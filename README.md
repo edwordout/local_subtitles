@@ -1,4 +1,4 @@
-# local-subtitles
+# local_subtitles
 
 Small local CLI for creating readable `.srt` subtitles from video files with
 `ffmpeg` and `faster-whisper`.
