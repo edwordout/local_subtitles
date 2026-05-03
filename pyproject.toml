@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "local-subtitles"
+version = "0.1.0"
+description = "Small local CLI for creating readable subtitles from video with faster-whisper."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = [
+    "faster-whisper>=1.0",
+]
+
+[project.scripts]
+gen-subtitles = "gen_subtitles:main"
+
+[tool.setuptools]
+py-modules = ["gen_subtitles"]
